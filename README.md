@@ -15,7 +15,7 @@
 
 ---
 <p>
-  <sub>¿Te gusta lo que ves? No dudes en pasarte y echar un vistazo a mi apartado creativo en diseño de experiencias e interfaces de usuario.</sub>
+  <sub>¿Te gusta lo que ves? No dudes en pasarte y echar un vistazo a mi apartado creativo.</sub>
 </p>
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Apoyarme-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/masdlave)
